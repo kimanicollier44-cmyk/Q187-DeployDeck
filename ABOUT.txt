@@ -1,0 +1,1 @@
+Q187-DeployDeck by Darion Kellar: the publish tracker for the Q187 fleet: per-repo checklist state for workflows, secrets, Docker publish, and Hub short across all 52 repos, seeded from the family's known state, with checklist, status, and pack-inventory modes Offline. Stdlib-only. Receipt-checked. Docker-ready. Cap-aware. Fleet-grade. Audit-ready.
